@@ -8,7 +8,6 @@
 
 This project implements a simple **agent-based model (ABM)** in R to simulate the spread of an infectious disease within a classroom setting. Each student is represented as an agent assigned to a fixed seat, and infection spreads probabilistically based on spatial proximity.
 
----
 
 ## Features
 
@@ -17,9 +16,11 @@ This project implements a simple **agent-based model (ABM)** in R to simulate th
 * Stochastic transmission model
 * Configurable epidemiological parameters
 * Basic compartment tracking (S, E, I, R)
-<img width="854" height="446" alt="soffice bin_88C5U842uN" src="https://github.com/user-attachments/assets/a6350d0c-f065-4099-b459-493761f8b183" />
 
 ---
+
+<img width="854" height="446" alt="soffice bin_88C5U842uN" src="https://github.com/user-attachments/assets/a6350d0c-f065-4099-b459-493761f8b183" />
+
 
 ## Model Description
 
